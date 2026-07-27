@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 1503
 slug  : the-mule
-seal  : c31542e5da2b2e15cb3f90656debba0e10d0df4cacbedc409dd3a7c814b653e8
-prev  : f5ac58d4cccb358a536a2aec838120ddd815d685dacf00080bc13dd1e9ee5d2c
-link  : e3b5d3c3a8e9c011545b6ab16ee9a21b1ec462f22820dffe20db2413136c3f2e
-head  : 117960589ab3434a71703add09b59af6906b1cf738b4485fa23e9f29718a6458
+seal  : 938b8d5a1294ae457e748c69d3247394a25685b1d4769f7dfda63934d43c1b74
+prev  : 693b206cb693a905ea73f70b488e032eb8faf0644d91ce989c5f6108a9d6ddd0
+link  : f2f24e5a80f6af94598603fd66b101eda72362c40bbaa97ffbf3d46417a19ebf
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
